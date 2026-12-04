@@ -576,7 +576,7 @@ function generateReceiptPdfDoc(order) {
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(8);
   doc.setTextColor(24, 24, 27);
-  doc.text('Thank you for ordering at 704 Eatery Yard!', pageWidth / 2, y, {
+  doc.text('Thank you for ordering at 704 Eatery Yard! See you again soon!', pageWidth / 2, y, {
     align: 'center'
   });
   y += 4;
